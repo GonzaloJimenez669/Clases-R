@@ -1,0 +1,35 @@
+#Tipos estructurados
+#vectores#
+x=c(1,2,3)
+y=1:3
+x
+y
+z=c("a","b","c")
+k=c("Matemáticas"=8.2,"Física"=6.5,"Economía"=4.5)
+names(k)
+length(k)
+j=c(4,7,9,10,12)
+x=c(2,4,6,8,10)
+x[c(F,F,T,F,F)]
+notas=c("Matemáticas"=8.2,"Física"=6.5,"Economía"=4.5)
+notas["Física"]
+i=1:3
+2%in%i
+x=c(1,2,3)
+x[2]
+x[2]=14
+x[2]
+x=c(1,2,3)
+c(x,c(4,5))
+x=c("a","b","c","d","e")
+x[-3]
+x[-c(2,4)]
+sexo=factor(c("mujer","hombre","mujer"))
+sexo
+class(sexo)
+str(sexo)
+grupo.sanguineo=factor(c("B","A","A"), levels=c("A","B","AB","0"))
+grupo.sanguineo
+grupo.sanguineo[2]="AB"
+grupo.sanguineo
+list("nombre"="María","edad"=21,"dirección"=list("calle"="Delicias","número"=24,"municipio"="Madrid"))
